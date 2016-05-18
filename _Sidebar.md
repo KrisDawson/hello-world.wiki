@@ -1,6 +1,7 @@
 [Javascript framework](https://github.com/sfwkrisdawson/hello-world/wiki/Javascript-Framework)
 
 * [Core functions](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework-Core)
-* [Custom form validation](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Dynamic-Form-Validation)
+* Dynamic forms
+  * [Custom form validation](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Dynamic-Form-Validation)
 
 [SQL Framework](http://www.cnn.com)
