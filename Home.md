@@ -1,3 +1,1 @@
-Welcome to the hello-world wiki!
-
-[JS Framework](https://github.com/sfwkrisdawson/hello-world/wiki/Javascript-Framework)
+This is totally a code wiki! Holy cow! Look at the toolbar on the side for some sample code.
