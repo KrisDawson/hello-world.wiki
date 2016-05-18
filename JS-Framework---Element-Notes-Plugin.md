@@ -45,5 +45,39 @@ $.fn.fwkElementNotes("#FormContainer", {}); //where #FormContainer is the select
 ```
 
 ## That...is not helpful, how can I adjust the styles??
-I'm working on it. This would be way easier if I had done this from the start, now I have to work my sample backwards to get these docs!
+Yeah yeah, alright so that just appends text onto the element which with the dynamic forms is likely the wrapper so you get a bunch of junk at the bottom of your page. So, let's step through a few things you'll want to do and how to set the options to make it happen. We're all in JS for this.
 
+##### Choosing which element to add the note to
+Okay, so let's add the default configuration for notes to our call. We'll set two options that control whether the note is appended or prepended and a selector that tells it which element in the container it should put the note in. Don't worry, there's another sample that lets you change the child based on what the note was on (field/section). In this case the fieldset used by sections won't match the selector we added so the plugin will fall back to pushing the note in the container, for a field however it will find the label and put the note inside.
+
+```javascript
+$.fn.fwkElementNotes("#FormContainer", {
+	DefaultConfig: {
+		Prepend: true,
+		AddNoteToElementSelector: "label"
+	}
+});
+```
+
+#### Using a different configuration based on the element the note is attached to
+This is where things can get crazy, we're going to add a ConfigBySelector property to our options. This is a JSON object with selector:config pairs. Two things to note, one the selectors are **top** down so put your most specific ones at the top and two the values from the default config will be used if you don't override them so you can only specify the parts you care about. And a third note, if a selector isn't matched the default config is used.
+
+Okay so in this sample we'll push the note for sections into the legend (label) of the fieldset and to show how complex you can make things we'll put another selector in just for fun.
+
+```javascript
+$.fn.fwkElementNotes("#FormContainer", {
+	DefaultConfig: {
+		Prepend: true,
+		AddNoteToElementSelector: "label"
+	},
+	ConfigBySelector: {
+		"fieldset [data-helloworld]": { // I won't be hit unless you put data-helloworld on a section in the XML!
+			Prepend: false,
+			AddNoteToElementSelector: "legend"
+		},
+		"fieldset": {
+			AddNoteToElementSelector: "legend"
+		}
+	}
+});
+```
