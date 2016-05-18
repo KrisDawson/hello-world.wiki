@@ -1,4 +1,4 @@
-# Dynamic Form Validation
+# Element notes plugin
 
 Okay this plugin doesn't actually *require* the dynamic form engine but let's face it most of you will start using it there first.
 
