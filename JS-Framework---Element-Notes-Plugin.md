@@ -4,6 +4,11 @@ Okay this plugin doesn't actually *require* the dynamic form engine but let's fa
 
 ##### Related JS libraries
 * fwk.core.js *(required)*
+* fwk.elementnotes.js *(required)*
+
+# .fwkElementNotes (formContainerSelector, options)
+
+**Description:** Finds all elements in the container(s) specified by the jquery selector and looks for ones configured to require notes (data-fwknote, although this can be changed). Adds the content of the note attribute to the element located.
 
 ## Extending an existing form with notes
 
@@ -38,4 +43,7 @@ Notes can currently be added to elements on the form using data- attributes on e
 ```javascript
 $.fn.fwkElementNotes("#FormContainer", {}); //where #FormContainer is the selector to your root container for the form
 ```
+
+## That...is not helpful, how can I adjust the styles??
+I'm working on it. This would be way easier if I had done this from the start, now I have to work my sample backwards to get these docs!
 
