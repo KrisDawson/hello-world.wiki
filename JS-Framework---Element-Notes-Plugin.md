@@ -81,3 +81,23 @@ $.fn.fwkElementNotes("#FormContainer", {
 	}
 });
 ```
+#### Override the rendering of the note
+I didn't even wait to be asked this time, that's how much I knew we'd want this feature. There's a few ways to do this but we'll stick to the simplest implementation for this example. We'll override the template both for the default and fieldset configs, for the fieldset config we'll push the note content into a child in the template using a selector (since as you surmised if we had nested elements the plugin would by default push the content into the parent it found).
+
+```javascript
+$.fn.fwkElementNotes("#FormContainer", {
+	DefaultConfig: {
+		Prepend: true,
+		AddNoteToElementSelector: "label",
+		NoteWrapperTemplate: "<button type='button'></button>"
+	},
+	ConfigBySelector: {
+		"fieldset": {
+			AddNoteToElementSelector: "legend",
+			NoteWrapperTemplate: "<p><span style='font-weight:bolder;'>Notes are awesome!</span><span data-noteherepls></span></p>",
+			PlaceNoteTextInElement: "span[data-noteherepls]"
+		}
+	}
+});
+
+```
