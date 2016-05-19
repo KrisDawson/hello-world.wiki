@@ -102,6 +102,24 @@ $.fn.fwkElementNotes("#FormContainer", {
 
 ```
 
+#### Applying a 3rd party plugin to notes (popover)
+
+To use another plugin alongside the note plugin you would add a function to the Initialized option and when it is called invoke your plugin.
+
+```javascript
+$.fn.fwkElementNotes("#FormContainer", {
+	Initialized: function () {
+		$('[data-toggle="popover"]').popover();
+	},
+	DefaultConfig: {
+		Prepend: true,
+		AddNoteToElementSelector: "label",
+		NoteWrapperTemplate: "<button type='button' class='btn btn-lg btn-danger' data-toggle='popover'>Click to toggle popover</button>",
+		PlaceNoteTextInAttribute: "data-content"
+	}
+});
+```
+
 ## Options
 
 | Name | Type | Notes |
