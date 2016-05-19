@@ -22,6 +22,8 @@ $(document).ready(function () {
 
 ## Getting the selected values
 
+Use the GetSelectedValues function on the instance of the plugin for the checkbox list you want values from to get an array of the selected values.
+
 ```javascript
 $(document).ready(function () {
 	var checklist = new $.fn.fwkDynamicCheckboxList({
