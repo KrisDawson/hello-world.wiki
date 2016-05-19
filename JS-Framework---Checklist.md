@@ -48,6 +48,17 @@ function GetValues() {
 }
 ```
 
+## Setting the selected values
+
+To set the selected values from code pass an array of the values to select to the SetSelectedValues function of the plugin instance.
+
+```javascript
+function SetValues() {
+	var selectedValues = ["1", "3"];
+	$("#checkboxcontainer").data("fwkchecklist").SetSelectedValues(selectedValues);
+}
+```
+
 ## Options
 
 | Name | Type | Notes |
