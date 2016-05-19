@@ -1,6 +1,6 @@
 The check list plugin allows you to create lists of checkboxes based on JSON data sources. Minimally you need to provide a container to place the list in, a list of items and a unique group name (to support <label for... so tablet users can click on the label to click the checkbox).
 
-### Basic usage
+## Basic usage
 
 ```javascript
 $(document).ready(function () {
@@ -19,3 +19,14 @@ $(document).ready(function () {
 	checklist.Initialize($("#checkboxcontainer"));
 });
 ```
+
+## Options
+
+| Name | Type | Notes |
+| --- | --- | --- |
+|     Config | *(json)* | The configuration that describes the list to create. |
+| GroupName | *(string)* | A globally unique name to give to the list, used to support linking the label with the checkbox so that user's can click either the label or checkbox to select an item.
+|     ContainerClass | *(string/[])* | One or more css classes to assign to the element wrapping the entire list. |
+| CheckboxContainerClass | *(string/[])* | One or more css classes to assign to the element wrapping a single checkbox and label. |
+|     InputElementClass | *(string/[])* | One or more css classes to assign to the checkbox element. |
+| LabelClass | *(string/[])* | One or more css classes to assign to a checkbox's label. |
