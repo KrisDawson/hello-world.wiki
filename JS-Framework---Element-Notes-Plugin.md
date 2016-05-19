@@ -101,3 +101,10 @@ $.fn.fwkElementNotes("#FormContainer", {
 });
 
 ```
+
+## Options
+
+| Name | Type | Notes
+--- | --- | ---
+| Initialized | *(function)* | Called when the plugin has finished creating the note elements.
+| NoteElementDataAttribute | *(string)* | The data attribute name used to locate elements to append notes to, default is fwknote (data-fwknote). This is one way to support multiple styles of note (error vs info) by calling the plugin twice with two different selectors (say fwkerror and fwkinfo).
