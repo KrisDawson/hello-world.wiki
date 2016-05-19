@@ -24,26 +24,26 @@ $(document).ready(function () {
 
 ```javascript
 $(document).ready(function () {
-		var checklist = new $.fn.fwkDynamicCheckboxList({
-			Config: {
-				Items: [
-					{ Label: "My first item", Value: "1", Tooltip: undefined },
-					{ Label: "Second", Value: "2", Tooltip: undefined },
-					{ Label: "Third", Value: "3", Tooltip: undefined },
-					{ Label: "Fourth", Value: "4", Tooltip: undefined }
-				]
-			},
-			GroupName: "FirstCheckList"
-		});
-
-		checklist.Initialize($("#checkboxcontainer"));
-		$("#checkboxcontainer").data("fwkchecklist", checklist);
+	var checklist = new $.fn.fwkDynamicCheckboxList({
+		Config: {
+			Items: [
+				{ Label: "My first item", Value: "1", Tooltip: undefined },
+				{ Label: "Second", Value: "2", Tooltip: undefined },
+				{ Label: "Third", Value: "3", Tooltip: undefined },
+				{ Label: "Fourth", Value: "4", Tooltip: undefined }
+			]
+		},
+		GroupName: "FirstCheckList"
 	});
 
-	function GetValues() {
-		var selectedValues = $("#checkboxcontainer").data("fwkchecklist").GetSelectedValues();
-		debugger; //selectedValues should be an array of the values of the items selected (0 length array for no selection)
-	}
+	checklist.Initialize($("#checkboxcontainer"));
+	$("#checkboxcontainer").data("fwkchecklist", checklist);
+});
+
+function GetValues() {
+	var selectedValues = $("#checkboxcontainer").data("fwkchecklist").GetSelectedValues();
+	debugger; //selectedValues should be an array of the values of the items selected (0 length array for no selection)
+}
 ```
 
 ## Options
