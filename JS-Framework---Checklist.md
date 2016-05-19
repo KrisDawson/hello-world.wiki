@@ -26,7 +26,7 @@ $(document).ready(function () {
 | --- | --- | --- |
 |     Config | *(json)* | The configuration that describes the list to create. |
 | GroupName | *(string)* | A globally unique name to give to the list, used to support linking the label with the checkbox so that user's can click either the label or checkbox to select an item.
-|     ContainerClass | *(string[])* | One or more css classes to assign to the element wrapping the entire list. |
-| CheckboxContainerClass | *(string[])* | One or more css classes to assign to the element wrapping a single checkbox and label. |
-|     InputElementClass | *(string[])* | One or more css classes to assign to the checkbox element. |
-| LabelClass | *(string[])* | One or more css classes to assign to a checkbox's label. |
+|     ContainerClass | *(string)* | One or more css classes to assign to the element wrapping the entire list. |
+| CheckboxContainerClass | *(string)* | One or more css classes to assign to the element wrapping a single checkbox and label. |
+|     InputElementClass | *(string)* | One or more css classes to assign to the checkbox element. |
+| LabelClass | *(string)* | One or more css classes to assign to a checkbox's label. |
