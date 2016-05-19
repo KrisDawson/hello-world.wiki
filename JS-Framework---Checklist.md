@@ -30,3 +30,10 @@ $(document).ready(function () {
 | CheckboxContainerClass | *(string)* | One or more css classes to assign to the element wrapping a single checkbox and label. |
 |     InputElementClass | *(string)* | One or more css classes to assign to the checkbox element. |
 | LabelClass | *(string)* | One or more css classes to assign to a checkbox's label. |
+
+## List Configuration
+
+| Name | Type | Notes |
+| --- | --- | --- |
+|     DataAttributes | *(json)* | An optional array of data- attributes, each item should be in the form of { Name: "", Value: "" } |
+| Items | *(json)* | A mandatory array containing the items to render, each item should be in the form of { Label: "", Value: "", Tooltip: "" }; the item object also supports the DataAttributes array.
