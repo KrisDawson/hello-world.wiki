@@ -59,6 +59,14 @@ function SetValues() {
 }
 ```
 
+## Clearing the selected values
+
+```javascript
+function ClearValues() {
+	$("#checkboxcontainer").data("fwkchecklist").SetSelectedValues([]);
+}
+```
+
 ## Options
 
 | Name | Type | Notes |
