@@ -104,7 +104,19 @@ $.fn.fwkElementNotes("#FormContainer", {
 
 ## Options
 
-| Name | Type | Notes
---- | --- | ---
-| Initialized | *(function)* | Called when the plugin has finished creating the note elements.
-| NoteElementDataAttribute | *(string)* | The data attribute name used to locate elements to append notes to, default is fwknote (data-fwknote). This is one way to support multiple styles of note (error vs info) by calling the plugin twice with two different selectors (say fwkerror and fwkinfo).
+| Name | Type | Notes |
+| --- | --- | --- |
+|     Initialized | *(function)* | Called when the plugin has finished creating the note elements. |
+| NoteElementDataAttribute | *(selector)* | The data attribute name used to locate elements to append notes to, default is fwknote (data-fwknote). This is one way to support multiple styles of note (error vs info) by calling the plugin twice with two different selectors (say fwkerror and fwkinfo). |
+|    DefaultConfig | *(json)* | This is used to provide the default rendering behavior for any matched element. See below for full options |
+| ConfigBySelector | *(json)* | A json object with one or more properties in the form of "selector" : config object (see below for options. The selection criteria is top down, place the most specific selector first, if none are matched default is taken. Default options are brought over to the selector configs if not specified. Ex. { "legend p[data-employmentsection]": {options}, "legend": {options}, "label": {options} } |
+
+#### DefaultConfig/Selector Config
+
+| Name | Type | Notes |
+| --- | --- | --- |
+|     Prepend | *(bool)* | Whether or not the note is appended or prepended to its container. Default is false (append). |
+| AddNoteToElementSelector | *(selector)* | By default the note element is added to the container the data-fwknote attribute is found on, often though this is a top-level container of some kind as in the dynamic form engine. To select a child element within the matched parent to place the note content in you can use this selector (so label[data-fieldlabel] or something). |
+|    NoteWrapperTemplate | *(string)* | Use this to define your own html to use for the note element, by default the note content will be placed in the root element. |
+| PlaceNoteTextInElement | *(selector)* | A selector that defines which child in the note wrapper template the note content should be placed in. Mutually exclusive of PlaceNoteTextInAttribute. |
+|    PlaceNoteTextInAttribute | *(string)* | If you want the content of the note to be placed in an attribute instead use this property to specify which attribute to use, for instance data-content if you're creating a popover. Mutually exclusive of PlaceNoteTextInElement. |
