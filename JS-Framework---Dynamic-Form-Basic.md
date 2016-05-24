@@ -1,0 +1,132 @@
+# Basic dynamic form sample
+The dynamic form plugin allows a large number of configuration options, the best way to get used to the form is to set up a basic page with a form and begin to work with the settings. This sample will create a simple form with a couple of fields with two different types of list controls. The JSON supplied to the dynamic form will typically come from a web service or action and in fact there is a bunch of middle-tier objects that will handle setting the layout values for cells appropriately to handle wrapping on multiple resolutions, but ultimately use of the form boils down to this basic set of configurations and functions.
+
+##### Related JS libraries
+* fwk.core.js *(required)*
+* fwk.dynamicforms.js *(required)*
+* fwk.listcontrols.js *(required)*
+
+##### Related .NET libraries
+* MVCFramework.DynamicFormEngine *(not required for sample but should be used for any production code)*
+
+### The field configuration JSON
+
+```javascript
+var formConfiguration = {
+	"MaxColumns": 12,
+	"Pages": [
+		{
+			"Label": "First page",
+			"Sections": [
+				{
+					"GUID": "sec1",
+					"Label": "Main section",
+					"Rows": [
+						{
+							"Cells": [
+								{
+									"SmallCol": 6,
+									"MediumCol": 6,
+									"LargeCol": 6,
+									"ClearSmall": false,
+									"ClearMedium": false,
+									"Fields": [
+										{
+											"Label": "Basic input",
+											"GUID": "text1",
+											"ListGUID": null,
+											"Type": "Text",
+											"Height": -1,
+											"IsMandatory": false
+										},
+										{
+											"Label": "Radio list",
+											"GUID": "radio1",
+											"Type": "RadioList",
+											"Height": -1,
+											"IsMandatory": false,
+											"ListGUID": "Guid1"
+										}
+									]
+								},
+								{
+									"SmallCol": 6,
+									"MediumCol": 6,
+									"LargeCol": 6,
+									"ClearSmall": false,
+									"ClearMedium": false,
+									"Fields": [
+										{
+											"Label": "Check list",
+											"GUID": "check1",
+											"Type": "CheckList",
+											"Height": -1,
+											"IsMandatory": true,
+											"ListGUID": "Guid1"
+										}
+									]
+								}
+							]
+						}
+					],
+					"Sections": []
+				}
+			]
+		}
+	],
+	"Lists": [
+		{
+			"Label": "",
+			"GUID": "Guid1",
+			"Items": [
+				{
+					"Label": "Item the first",
+					"Value": "first",
+					"Tooltip": null
+				},
+				{
+					"Label": "Second",
+					"Value": "second",
+					"Tooltip": null
+				},
+				{
+					"Label": "Third",
+					"Value": "third",
+					"Tooltip": null
+				},
+				{
+					"Label": "Fourth",
+					"Value": "fourth",
+					"Tooltip": null
+				}
+			]
+		}
+	],
+};
+```
+
+### Response JSON, for loading pre-existing values or defaults for a new record
+
+```javascript
+var formResponses = {
+	"Responses": [
+		{
+			"FieldGUID": "guid1",
+			"Value": "Hello world"
+		},
+		{
+			"FieldGUID": "guid2",
+			"Value": "first"
+		},
+		{
+			"FieldGUID": "radio1",
+			"Value": "second"
+		},
+		{
+			"FieldGUID": "check1",
+			"Value": ["first", "third"]
+		}
+	],
+	"SectionStates": []
+};
+```
