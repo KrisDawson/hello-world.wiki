@@ -4,6 +4,8 @@ Extending the dynamic forms built-in validation is possible using optional XML m
 
 ##### Related JS libraries
 * fwk.core.js *(required)*
+* fwk.dynamicforms.js *(required)*
+* fwk.listcontrols.js *(required by dynamic forms)*
 * fwk.validations.js
 
 ##### Related .NET libraries
