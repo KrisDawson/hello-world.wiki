@@ -9,6 +9,71 @@ The dynamic form plugin allows a large number of configuration options, the best
 ##### Related .NET libraries
 * MVCFramework.DynamicFormEngine *(not required for sample but should be used for any production code)*
 
+### HTML and CSS
+
+```html
+<style>
+	.block {
+		display: block;
+	}
+
+	.width-100 {
+		width: 100% !important;
+	}
+
+	.fieldlabel {
+		color: #333333;
+		font-size: 9pt;
+	}
+
+	.fwk-mandatory:before {
+		content: "* ";
+		font-size: 13pt;
+		color: #dd5a43;
+	}
+
+	.ErrorList {
+		padding-left: 24px !important;
+	}
+
+		.ErrorList li {
+			color: #dd5a43;
+		}
+
+	.Invalid label {
+		color: red;
+	}
+
+	.tab-pane {
+		display: none;
+	}
+
+		.tab-pane.active {
+			display: block;
+		}
+
+	.form-section {
+		margin-left: 16px;
+	}
+
+	.greenbutton {
+		color: green;
+	}
+
+	.redbutton {
+		color:red;
+	}
+</style>
+
+<button onclick="LookAtValues();">Look at values</button>
+<button onclick="CheckValidationResult();">Check validation</button>
+<br />
+
+<div id="FormContainer">
+
+</div>
+```
+
 ### The field configuration JSON
 
 ```javascript
