@@ -195,3 +195,22 @@ var formResponses = {
 	"SectionStates": []
 };
 ```
+
+### Initializing the plugin and rendering
+
+```javascript
+$(document).ready(function () {
+	var options = {
+		Config: formConfiguration,
+		UseDateInput: false, //in an MVC cshtml form you would bind this to IsMobile (turn input type=date on for tablets and phones etc)
+		CellClass: "form-group",
+		FieldLabelClass: ["fieldlabel", "block"],
+		MandatoryFieldLabelClass: "fwk-mandatory",
+		SectionClass: "form-section"
+	};
+	
+	var dynamicForm = new $.fn.fwkForm(options);
+	$("#FormContainer").data("fwkDynForm", dynamicForm);
+	dynamicForm.InitializeForm("#FormContainer", formResponses.Responses, formResponses.SectionStates);
+});
+```
