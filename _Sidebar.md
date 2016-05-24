@@ -2,7 +2,7 @@ JavaScript framework
 
 * [Core functions](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework-Core)
 * UI Elements
-  * [Checkbox List](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Checklist)
+  * [Checkbox list](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Checklist)
 * Dynamic forms
   * [Custom form validation](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Dynamic-Form-Validation)
   * [Adding notes to elements](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Element-Notes-Plugin)
