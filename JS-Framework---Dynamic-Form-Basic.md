@@ -214,3 +214,17 @@ $(document).ready(function () {
 	dynamicForm.InitializeForm("#FormContainer", formResponses.Responses, formResponses.SectionStates);
 });
 ```
+
+### Functions for the two test buttons
+
+```javascript
+function LookAtValues() {
+	var values = $("#FormContainer").data("fwkDynForm").GetFormValues();
+	alert(JSON.stringify(values));
+}
+
+function CheckValidationResult() {
+	var result = $("#FormContainer").data("fwkDynForm").ValidateForm();
+	alert(JSON.stringify(result));
+}
+```
