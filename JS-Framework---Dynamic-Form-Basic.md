@@ -4,7 +4,7 @@ The dynamic form plugin allows a large number of configuration options, the best
 ##### Related JS libraries
 * fwk.core.js *(required)*
 * fwk.dynamicforms.js *(required)*
-* fwk.listcontrols.js *(required)*
+* fwk.listcontrols.js *(required by dynamic forms)*
 
 ##### Related .NET libraries
 * MVCFramework.DynamicFormEngine *(not required for sample but should be used for any production code)*
