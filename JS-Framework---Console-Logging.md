@@ -15,4 +15,4 @@ $(document).ready(function () {
 });
 ```
 
-![](https://github.com/sfwkrisdawson/hello-world/blob/master/DebuggingMessages.PNG)
+![image of console messages](https://github.com/sfwkrisdawson/hello-world/blob/master/DebuggingMessages.PNG)
