@@ -1,6 +1,7 @@
 JavaScript framework
 
 * [Core functions](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework-Core)
+  * [Adding debug info](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Console-Logging)
 * UI Elements
   * [Checkbox list](https://github.com/sfwkrisdawson/hello-world/wiki/JS-Framework---Checklist)
 * Dynamic forms
