@@ -15,5 +15,4 @@ $(document).ready(function () {
 });
 ```
 
-
-
+![](https://github.com/sfwkrisdawson/hello-world/blob/master/DebuggingMessages.PNG)
