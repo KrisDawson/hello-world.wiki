@@ -31,3 +31,27 @@ if ($.fn.fwkIsUndefinedOrEmpty(myVariable) !== true) alert("You WILL see this al
 	});
 </script>
 ```
+
+# .fwkExecuteFunction(string, [0..*]arguments)
+
+This method is used to invoke a javascript function on the client's browser without having to use the eval function (similar to code evaluation in SQL). This allows us to create a more secure method of invoking custom code and also allows us to avoid any sandbox issues that might arise from eval. A function name should be passed in fully qualified by namespace (most global functions have no namespace, jquery functions do for example) and then 0 or more arguments that should be mirrored over to the function being invoked. fwkExecuteFunction will return whatever value was returned from the invoked function.
+
+```javascript
+<script type="text/javascript">
+	function InvokeAnAlert(message) {
+		if (message == undefined) {
+			alert("Give me a message!");
+		} else {
+			alert(message);
+		}
+	}
+
+	$(document).ready(function () {
+		$.fn.fwkExecuteFunction("InvokeAnAlert"); //will see the "no message" alert
+		$.fn.fwkExecuteFunction("InvokeAnAlert", "Hello world"); //will see hello world in an alert
+
+		var anArray = ["one", "two"];
+		if ($.fn.fwkExecuteFunction("$.isArray", anArray) === true) alert("It's an array"); //will see the alert
+	});
+</script>
+```
