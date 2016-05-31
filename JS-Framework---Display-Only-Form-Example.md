@@ -10,6 +10,10 @@ The dynamic form plugin allows you to use all your infrastructure for form layou
 ##### Related .NET libraries
 * MVCFramework.DynamicFormEngine *(not required for sample but should be used for any production code)*
 
+### Notes on usage
+
+When the fields are rendered using this method each field is given a name matching the type of field it is, in the sample css below we use that to make some rather poor stylistic choices for radio and check lists.
+
 ### HTML and CSS
 
 ```html
