@@ -14,6 +14,8 @@ The dynamic form plugin allows you to use all your infrastructure for form layou
 
 When the fields are rendered using this method each field is given a name matching the type of field it is, in the sample css below we use that to make some rather poor stylistic choices for radio and check lists.
 
+![image of display only form](https://github.com/sfwkrisdawson/hello-world/blob/master/DisplayOnlyScreenShot.PNG)
+
 ### HTML and CSS
 
 ```html
