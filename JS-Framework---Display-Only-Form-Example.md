@@ -228,3 +228,31 @@ var formResponses = {
 	"SectionStates": []
 };
 ```
+
+### Initializing the plugin and rendering
+
+```javascript
+$(document).ready(function () {
+	$.fn.fwkEnableDebugging(); // should always be first
+
+	var options = {
+		Config: formConfiguration,
+		/* new */
+		DisplayOnly: true,
+		DisplayOnlyElementClass: "fwkDisplayValue",
+		DisplayOnlyEmptyValueText: "not answered",
+		DisplayOnlyEmptyElementClass: "fwkEmptyDisplayValue",
+		DisplayOnlyTrueText: "Yes",
+		DisplayOnlyFalseText: "No",
+		/* ** */
+		CellClass: "form-group",
+		FieldLabelClass: ["fieldlabel", "block"],
+		MandatoryFieldLabelClass: "fwk-mandatory",
+		SectionClass: "form-section"
+	};
+	
+	var dynamicForm = new $.fn.fwkForm(options);
+	$("#FormContainer").data("fwkDynForm", dynamicForm);
+	dynamicForm.InitializeForm("#FormContainer", formResponses.Responses, formResponses.SectionStates);
+});
+```
