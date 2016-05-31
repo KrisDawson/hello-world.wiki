@@ -1,6 +1,6 @@
 # Basic display-only dynamic form sample
 
-The dynamic form plugin allows you to use all your infrastructure for form layouts and responses to also drive display-only representations of the data for locked entities or users with less permissions and so on.
+The dynamic form plugin allows you to use all your infrastructure for form layouts and responses to also drive display-only representations of the data for locked entities or users with less permissions and so on. Note that a form that uses the sub-form plugin as well will work with the display only switch by default.
 
 ##### Related JS libraries
 * fwk.core.js *(required)*
@@ -199,3 +199,32 @@ var formConfiguration = {
 };
 ```
 
+### Response JSON, for loading pre-existing values or defaults for a new record
+
+```javascript
+var formResponses = {
+	"Responses": [
+		{
+			"FieldGUID": "guid1",
+			"Value": "Hello world"
+		},
+		{
+			"FieldGUID": "guid2",
+			"Value": "first"
+		},
+		{
+			"FieldGUID": "radio1",
+			"Value": "second"
+		},
+		{
+			"FieldGUID": "checkbox1",
+			"Value": true
+		},
+		{
+			"FieldGUID": "check1",
+			"Value": ["first", "third"]
+		}
+	],
+	"SectionStates": []
+};
+```
