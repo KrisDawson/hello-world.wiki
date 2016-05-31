@@ -95,3 +95,107 @@ The dynamic form plugin allows you to use all your infrastructure for form layou
 
 </div>
 ```
+
+### The field configuration JSON
+
+```javascript
+var formConfiguration = {
+	"MaxColumns": 12,
+	"Pages": [
+		{
+			"Label": "First page",
+			"Sections": [
+				{
+					"GUID": "sec1",
+					"Label": "Main section",
+					"Rows": [
+						{
+							"Cells": [
+								{
+									"SmallCol": 6,
+									"MediumCol": 6,
+									"LargeCol": 6,
+									"ClearSmall": false,
+									"ClearMedium": false,
+									"Fields": [
+										{
+											"Label": "Basic input",
+											"GUID": "text1",
+											"ListGUID": null,
+											"Type": "Text",
+											"Height": -1,
+											"IsMandatory": false
+										},
+										{
+											"Label": "Radio list",
+											"GUID": "radio1",
+											"Type": "RadioList",
+											"Height": -1,
+											"IsMandatory": false,
+											"ListGUID": "Guid1"
+										},
+										{
+											"Label": "Checkbox",
+											"GUID": "checkbox1",
+											"Type": "Checkbox",
+											"IsMandatory": false
+										}
+									]
+								},
+								{
+									"SmallCol": 6,
+									"MediumCol": 6,
+									"LargeCol": 6,
+									"ClearSmall": false,
+									"ClearMedium": false,
+									"Fields": [
+										{
+											"Label": "Check list",
+											"GUID": "check1",
+											"Type": "CheckList",
+											"Height": -1,
+											"IsMandatory": true,
+											"ListGUID": "Guid1"
+										}
+									]
+								}
+							]
+						}
+					],
+					"Sections": []
+				}
+			]
+		}
+	],
+	"Lists": [
+		{
+			"Label": "",
+			"GUID": "Guid1",
+			"Items": [
+				{
+					"Label": "Item the first",
+					"Value": "first",
+					"Tooltip": null
+				},
+				{
+					"Label": "Second",
+					"Value": "second",
+					"Tooltip": null
+				},
+				{
+					"Label": "Third",
+					"Value": "third",
+					"Tooltip": null
+				},
+				{
+					"Label": "Fourth",
+					"Value": "fourth",
+					"Tooltip": null
+				}
+			]
+		}
+	],
+	"Validations": []
+};
+```
+
